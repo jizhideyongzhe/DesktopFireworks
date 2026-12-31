@@ -2,6 +2,8 @@
 
 在 Windows 桌面上放一场烟花。按住 Ctrl，点一下让烟花在鼠标处绽放，拖出一条烟花轨迹，或写下「节日快乐」，让几块屏幕一起亮起来。
 
+**支持 Windows 10 / 11 64 位（x64），免安装，解压即用。** 绝大多数电脑无需额外安装运行环境。
+
 **[下载桌面花火 1.5.1 · Windows x64 ZIP](https://github.com/jizhideyongzhe/DesktopFireworks/releases/download/v1.5.1/Fireworks-Windows-x64.zip)**　·　[全部版本](https://github.com/jizhideyongzhe/DesktopFireworks/releases)
 
 ![红金色的「节日快乐」烟花在 Windows 桌面上绽放](holiday.jpg)
@@ -37,9 +39,16 @@
 - 如果需要输入反引号、用 Ctrl 在桌面框选文件，或其他软件也用双击 Ctrl，可在面板下方分别关闭对应快捷操作。
 - 鼠标快捷操作使用 Windows 键鼠钩子识别按键和点击，不保存按键内容。程序会在 `%LOCALAPPDATA%\FireworksDesktop` 保存设置、运行资源和浏览器缓存。
 
-## 运行环境
+## 使用提示
 
-建议使用 Windows 10 / 11 x64，需要 .NET Framework 4.8 和 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。独占全屏应用可能遮挡烟花。
+独占全屏应用可能遮挡烟花，可切换到窗口模式查看。
+
+<details>
+<summary>打不开程序，提示缺少运行组件？</summary>
+
+按提示补装缺少的组件即可。若提示缺少 WebView2，请从微软下载 [WebView2 Evergreen 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。若提示缺少 .NET Framework，请安装 [.NET Framework 4.8 运行时](https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net48)。安装后重新打开桌面花火。
+
+</details>
 
 本仓库提供 Windows 桌面版成品及使用说明。程序未做代码签名，请核对下载来源。ZIP 内含「桌面花火.exe」和「使用说明.txt」。
 
